@@ -6,7 +6,7 @@ Created by **Mary Rose Mathew**, a hands-on product design lead working across c
 
 Use the skills in an assistant that supports local skills, copy a prompt into your preferred chat tool, or work through a template yourself. No API key, subscription or runtime dependency is included or required by this repository.
 
-**Start here:** [Pick a skill](#pick-the-decision-you-need-to-make) · [See a worked example](examples/kit-draft-live.md) · [Download all five](downloads/all-skills.zip) · [Read the validation limits](validation/REPORT.md)
+**Start here:** [Pick a skill](#pick-the-decision-you-need-to-make) · [See a worked example](examples/kit-draft-live.md) · [Download all five](downloads/all-skills.zip?raw=1) · [Read the validation limits](validation/REPORT.md)
 
 ## Pick the decision you need to make
 
@@ -35,13 +35,13 @@ If research is missing, expect a research plan or provisional options. If a crit
 
 ## Install only what you need
 
-Download and unzip one archive below, or [all five](downloads/all-skills.zip). Each archive contains a standalone skill folder, its template, output guidance and the MIT licence. Place a skill folder directly in your tool's supported skills directory, with `SKILL.md` immediately inside it. Follow your tool's discovery/reload instructions. Skill discovery and file access depend on the host tool; the plain prompts need no installation.
+Download and unzip one archive below, or [all five](downloads/all-skills.zip?raw=1). Each archive contains a standalone skill folder, its template, output guidance and the MIT licence. Place a skill folder directly in your tool's supported skills directory, with `SKILL.md` immediately inside it. Follow your tool's discovery/reload instructions. Skill discovery and file access depend on the host tool; the plain prompts need no installation.
 
-- [Problem framing](downloads/frame-product-problem.zip)
-- [Workflow review](downloads/review-product-workflows.zip)
-- [Research to priorities](downloads/research-to-priorities.zip)
-- [AI interaction review](downloads/review-ai-interactions.zip)
-- [Delivery preparation](downloads/prepare-design-delivery.zip)
+- [Problem framing](downloads/frame-product-problem.zip?raw=1)
+- [Workflow review](downloads/review-product-workflows.zip?raw=1)
+- [Research to priorities](downloads/research-to-priorities.zip?raw=1)
+- [AI interaction review](downloads/review-ai-interactions.zip?raw=1)
+- [Delivery preparation](downloads/prepare-design-delivery.zip?raw=1)
 
 You can also use the editable Markdown templates under each skill's `assets/` directory without an AI tool. Machine-readable records are optional; human-readable documents are the default.
 

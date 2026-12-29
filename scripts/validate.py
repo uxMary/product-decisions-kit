@@ -79,7 +79,7 @@ def check_repo():
         for link in re.findall(r'\]\(([^)]+)\)', path.read_text()):
             if re.match(r'^[a-zA-Z]+:', link) or link.startswith('#'):
                 continue
-            target = (path.parent / link.split('#')[0]).resolve()
+            target = (path.parent / link.split('#')[0].split('?')[0]).resolve()
             if not target.exists():
                 raise ValueError(f'Broken local link in {path.relative_to(ROOT)}: {link}')
     return count
