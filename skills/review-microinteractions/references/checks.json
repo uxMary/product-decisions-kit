@@ -1,0 +1,199 @@
+[
+  {
+    "id": "MIC-01",
+    "skill": "review-microinteractions",
+    "title": "Purpose and no-motion baseline",
+    "question": "Name the task benefit. Compare keeping, simplifying or removing the effect; no added animation may be the best recommendation.",
+    "sources": [
+      "apple-motion",
+      "material-motion",
+      "nng-motion-purpose"
+    ],
+    "observedModes": [
+      "provided-observation",
+      "interactive",
+      "video"
+    ]
+  },
+  {
+    "id": "MIC-02",
+    "skill": "review-microinteractions",
+    "title": "Trigger, rules and states",
+    "question": "Specify the trigger, conditions, affected scope, state transition and repeat behaviour. Distinguish hover, keyboard, touch and programmatic changes.",
+    "sources": [
+      "apple-motion",
+      "wcag22"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "video"
+    ]
+  },
+  {
+    "id": "MIC-03",
+    "skill": "review-microinteractions",
+    "title": "Truthful feedback",
+    "question": "Does feedback reflect the authoritative result? Do not show success from an animation ending or invent a progress percentage for an unmeasured process.",
+    "sources": [
+      "wcag-status",
+      "nng-heuristics"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "provided-observation"
+    ]
+  },
+  {
+    "id": "MIC-04",
+    "skill": "review-microinteractions",
+    "title": "Latency and optimistic changes",
+    "question": "Give meaningful immediate acknowledgement without confusing it with completion. Optimistic changes need a known reconciliation/recovery contract.",
+    "sources": [
+      "apple-motion"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "provided-observation"
+    ]
+  },
+  {
+    "id": "MIC-05",
+    "skill": "review-microinteractions",
+    "title": "Timing and platform fit",
+    "question": "Use existing platform/system tokens where available. Any proposed timing is a design hypothesis, not a universal millisecond rule.",
+    "sources": [
+      "material-motion",
+      "apple-motion",
+      "nng-motion-execution"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "video",
+      "measured"
+    ]
+  },
+  {
+    "id": "MIC-06",
+    "skill": "review-microinteractions",
+    "title": "Interruption and cancellation",
+    "question": "Can the person continue or interrupt a transition? Stopping an animation is different from cancelling an already-started external operation.",
+    "sources": [
+      "apple-motion"
+    ],
+    "observedModes": [
+      "interactive",
+      "code"
+    ]
+  },
+  {
+    "id": "MIC-07",
+    "skill": "review-microinteractions",
+    "title": "Reduced motion and stable alternatives",
+    "question": "Describe a reduced-motion or no-motion version that preserves state and task information. Inspect the preference response; do not assume a CSS declaration covers every component.",
+    "sources": [
+      "wcag-motion",
+      "apple-motion",
+      "material-motion"
+    ],
+    "observedModes": [
+      "interactive",
+      "code"
+    ]
+  },
+  {
+    "id": "MIC-08",
+    "skill": "review-microinteractions",
+    "title": "Input and gesture alternatives",
+    "question": "Do not make feedback hover-only or operation drag-only. Check keyboard and a suitable simple-pointer alternative independently.",
+    "sources": [
+      "wcag-drag",
+      "wcag22"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "assistive-technology"
+    ]
+  },
+  {
+    "id": "MIC-09",
+    "skill": "review-microinteractions",
+    "title": "Focus and announcements",
+    "question": "Keep focus intentional and announce material status when appropriate. Do not move focus merely to announce a toast or announce every keystroke.",
+    "sources": [
+      "wcag-status",
+      "wcag-focus"
+    ],
+    "observedModes": [
+      "interactive",
+      "assistive-technology",
+      "code"
+    ]
+  },
+  {
+    "id": "MIC-10",
+    "skill": "review-microinteractions",
+    "title": "Frequency and attention",
+    "question": "Repeated decorative loops, peripheral movement and cursor followers may compete with the task. Check actual interference and offer a calmer baseline.",
+    "sources": [
+      "apple-motion",
+      "wcag-pause",
+      "nng-motion-purpose",
+      "nng-motion-execution"
+    ],
+    "observedModes": [
+      "interactive",
+      "video",
+      "provided-observation"
+    ]
+  },
+  {
+    "id": "MIC-11",
+    "skill": "review-microinteractions",
+    "title": "Automatic motion and flashing",
+    "question": "Identify the applicable criterion and its conditions before reporting a failure. Do not create flashing demonstrations or label every spinner a violation.",
+    "sources": [
+      "wcag-pause",
+      "wcag22"
+    ],
+    "observedModes": [
+      "interactive",
+      "video",
+      "code",
+      "measured"
+    ]
+  },
+  {
+    "id": "MIC-12",
+    "skill": "review-microinteractions",
+    "title": "Performance and execution truth",
+    "question": "Consider low-powered devices, frame stability, battery and rapid repeated input. A smooth visual effect is not evidence of a successful backend action.",
+    "sources": [
+      "apple-motion"
+    ],
+    "observedModes": [
+      "interactive",
+      "measured",
+      "code"
+    ]
+  },
+  {
+    "id": "MIC-13",
+    "skill": "review-microinteractions",
+    "title": "Recovery and limits of undo",
+    "question": "Specify what can really be reversed, how long recovery is available if known, and how an uncertain external result is reconciled before retry.",
+    "sources": [
+      "wcag-status",
+      "apple-motion"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "provided-observation"
+    ]
+  }
+]

@@ -82,7 +82,7 @@ class ReviewContractTests(unittest.TestCase):
             validation.validate_record(self.record)
 
     def test_all_worked_examples_and_document_links_are_consistent(self):
-        self.assertEqual(validation.check_repo(), 30)
+        self.assertEqual(validation.check_repo(), 38)
 
 
 if __name__ == '__main__':

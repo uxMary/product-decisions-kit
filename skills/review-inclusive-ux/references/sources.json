@@ -1,0 +1,132 @@
+[
+  {
+    "id": "ms-inclusive",
+    "publisher": "Microsoft",
+    "title": "Inclusive Design",
+    "url": "https://inclusive.microsoft.design/",
+    "kind": "methodology",
+    "access": "public page reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Identify exclusion and involve people with varied lived experiences; an inclusion method, not a conformance test."
+  },
+  {
+    "id": "google-inclusive",
+    "publisher": "Google / web.dev",
+    "title": "Design and user experience",
+    "url": "https://web.dev/learn/accessibility/design-ux",
+    "kind": "educational-guidance",
+    "access": "public page reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Consider comparable task experiences, different situations and interaction methods."
+  },
+  {
+    "id": "apple-motion",
+    "publisher": "Apple",
+    "title": "Motion — Human Interface Guidelines",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/motion",
+    "kind": "platform-guidance",
+    "access": "official Markdown version reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Motion should have a task purpose, remain optional and avoid imposing repeated delays."
+  },
+  {
+    "id": "wcag22",
+    "publisher": "W3C",
+    "title": "WCAG 2.2 Recommendation",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "kind": "normative-standard",
+    "access": "public recommendation reviewed for the scoped criteria; no exhaustive audit claimed",
+    "reviewed": "2026-12-29",
+    "scope": "Normative web success criteria and conformance requirements. Applicability, level, exceptions and complete-process scope matter."
+  },
+  {
+    "id": "wcag-drag",
+    "publisher": "W3C WAI",
+    "title": "Understanding 2.5.7 Dragging Movements (AA)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+    "kind": "informative-explanation",
+    "access": "public page reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "A suitable non-drag single-pointer operation is distinct from keyboard access; the criterion includes exceptions."
+  },
+  {
+    "id": "wcag-target",
+    "publisher": "W3C WAI",
+    "title": "Understanding 2.5.8 Target Size (Minimum) (AA)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+    "kind": "informative-explanation",
+    "access": "public page reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Assess CSS target geometry or applicable spacing/equivalence exceptions; screenshot pixels alone may not establish it."
+  },
+  {
+    "id": "wcag-focus",
+    "publisher": "W3C WAI",
+    "title": "Understanding 2.4.11 Focus Not Obscured (Minimum) (AA)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+    "kind": "informative-explanation",
+    "access": "public page reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Inspect whether author-created content entirely hides a focused control; this criterion is not an all-purpose focus audit."
+  },
+  {
+    "id": "wcag-auth",
+    "publisher": "W3C WAI",
+    "title": "Understanding 3.3.8 Accessible Authentication (Minimum) (AA)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+    "kind": "informative-explanation",
+    "access": "public page reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Check cognitive burdens, assistance and alternatives within the criterion’s scope and exceptions."
+  },
+  {
+    "id": "wcag-status",
+    "publisher": "W3C WAI",
+    "title": "Understanding 4.1.3 Status Messages (AA)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+    "kind": "informative-explanation",
+    "access": "public page reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Relevant dynamic messages need programmatic exposure; avoid assuming a visible toast is announced."
+  },
+  {
+    "id": "wcag-motion",
+    "publisher": "W3C WAI",
+    "title": "Understanding 2.3.3 Animation from Interactions (AAA)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html",
+    "kind": "informative-explanation",
+    "access": "public page reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Assess disabling non-essential interaction motion. This is AAA and distinct from automatic moving content."
+  },
+  {
+    "id": "wcag-pause",
+    "publisher": "W3C WAI",
+    "title": "Understanding 2.2.2 Pause, Stop, Hide (A)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+    "kind": "informative-explanation",
+    "access": "public page reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Automatic motion and updating have specific trigger, duration and parallel-content conditions and exceptions; inspect those before asserting failure."
+  },
+  {
+    "id": "nng-heuristics",
+    "publisher": "Nielsen Norman Group / Jakob Nielsen",
+    "title": "Nielsen’s usability heuristics",
+    "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+    "kind": "heuristic-guidance",
+    "access": "public article reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Use broad principles to investigate task clarity, control and recovery; context determines whether a design choice is a problem."
+  },
+  {
+    "id": "nng-evaluation",
+    "publisher": "Nielsen Norman Group",
+    "title": "Heuristic evaluation method",
+    "url": "https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/",
+    "kind": "evaluation-method",
+    "access": "public article reviewed",
+    "reviewed": "2026-12-29",
+    "scope": "Bound the review and compare independent evaluations when available. Expert inspection complements rather than replaces participant research."
+  }
+]

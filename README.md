@@ -1,12 +1,12 @@
 # Product Decisions Kit
 
-**Five practical skills for moving from an unclear request to a reviewable delivery plan.**
+**Seven practical skills for product decisions, inclusive UX and microinteraction reviews.**
 
 Created by **Mary Rose Mathew**, a hands-on product design lead working across complex enterprise workflows and AI-assisted product experiences. The kit makes the questions, trade-offs and evidence behind a design decision easier to inspect and reuse. Content and implementation were developed with AI assistance and human-directed review.
 
 Use the skills in an assistant that supports local skills, copy a prompt into your preferred chat tool, or work through a template yourself. No API key, subscription or runtime dependency is included or required by this repository.
 
-**Start here:** [Pick a skill](#pick-the-decision-you-need-to-make) · [See a worked example](examples/kit-draft-live.md) · [Download all five](downloads/all-skills.zip?raw=1) · [Read the validation limits](validation/REPORT.md)
+**Start here:** [Pick a skill](#pick-the-decision-you-need-to-make) · [See a worked example](examples/kit-draft-live.md) · [Download all seven](downloads/all-skills.zip?raw=1) · [Read the validation limits](validation/REPORT.md)
 
 ## Pick the decision you need to make
 
@@ -17,8 +17,20 @@ Use the skills in an assistant that supports local skills, copy a prompt into yo
 | What should we prioritise after research? | [Turn research into shared priorities](skills/research-to-priorities/SKILL.md) | Traceable opportunities, a decision workshop and recorded agreements or dissent | [Prompt](prompts/research-to-priorities.md) |
 | Can people understand and control the AI? | [Review AI actions and user control](skills/review-ai-interactions/SKILL.md) | A review of context, authority, action boundaries and recovery | [Prompt](prompts/review-ai-interactions.md) |
 | What must be clear before Engineering builds this? | [Prepare a design for delivery](skills/prepare-design-delivery/SKILL.md) | A scoped slice, acceptance criteria, dependencies and release checks | [Prompt](prompts/prepare-design-delivery.md) |
+| Who could this experience exclude? | [Review inclusive UX](skills/review-inclusive-ux/SKILL.md) | Person-context barriers, proposed alternatives and scoped verification | [Prompt](prompts/review-inclusive-ux.md) |
+| What feedback or transition helps this task? | [Review microinteractions](skills/review-microinteractions/SKILL.md) | Trigger/state/feedback specification, reduced/no-motion alternative and recovery cases | [Prompt](prompts/review-microinteractions.md) |
 
 Use one skill for a focused decision. Use several in sequence when starting a project from scratch. They share evidence standards, but they have different outputs and stopping points. A proposed priority is not an agreement; a design review is not implementation verification.
+
+## Focused reviews with credited guidance
+
+The [inclusive UX and microinteraction reviewers](principles/README.md) draw on selected Microsoft, Google/Material, Apple, Nielsen Norman Group and W3C resources. The library links to originals, distinguishes source authority and records access limits. It contains original questions rather than copies of vendor toolkits.
+
+**Try inclusive UX:** “Review this report-selection task. I have only a screenshot. Identify visible concerns and inclusion risks, and keep keyboard, screen-reader and other unavailable tests explicit.”
+
+**Try microinteractions:** “Review the proposed save feedback. Separate pending work from confirmed success. Suggest normal and no-motion behaviour, focus/announcements and recovery, using our existing component system.”
+
+Choose relevant checks instead of claiming to check everything. [See the source and evidence guide](principles/README.md).
 
 ## Try it in ten minutes
 
@@ -35,19 +47,21 @@ If research is missing, expect a research plan or provisional options. If a crit
 
 ## Install only what you need
 
-Download and unzip one archive below, or [all five](downloads/all-skills.zip?raw=1). Each archive contains a standalone skill folder, its template, output guidance and the MIT licence. Place a skill folder directly in your tool's supported skills directory, with `SKILL.md` immediately inside it. Follow your tool's discovery/reload instructions. Skill discovery and file access depend on the host tool; the plain prompts need no installation.
+Download and unzip one archive below, or [all seven](downloads/all-skills.zip?raw=1). Each archive contains a standalone skill folder, its template, output guidance and the MIT licence. Place a skill folder directly in your tool's supported skills directory, with `SKILL.md` immediately inside it. Follow your tool's discovery/reload instructions. Skill discovery and file access depend on the host tool; the plain prompts need no installation.
 
 - [Problem framing](downloads/frame-product-problem.zip?raw=1)
 - [Workflow review](downloads/review-product-workflows.zip?raw=1)
 - [Research to priorities](downloads/research-to-priorities.zip?raw=1)
 - [AI interaction review](downloads/review-ai-interactions.zip?raw=1)
 - [Delivery preparation](downloads/prepare-design-delivery.zip?raw=1)
+- [Inclusive UX review](downloads/review-inclusive-ux.zip?raw=1)
+- [Microinteraction review](downloads/review-microinteractions.zip?raw=1)
 
 You can also use the editable Markdown templates under each skill's `assets/` directory without an AI tool. Machine-readable records are optional; human-readable documents are the default.
 
 ## Worked examples
 
-Each example applies all five skills to the same task, making the differences between them visible. Requests, proposed changes and outputs are authored exercises. The named companies did not provide these briefs, adopt the kit or endorse it.
+The first six examples apply the original five product-decision skills to the same task, making their boundaries visible. Four focused examples below demonstrate the two reviewers. Requests, proposed changes and outputs are authored exercises. The named companies did not provide these briefs, adopt the kit or endorse it.
 
 | Example | Decision pressure it explores |
 |---|---|
@@ -58,13 +72,15 @@ Each example applies all five skills to the same task, making the differences be
 | [Google Pay India: an uncertain outcome](examples/pay-uncertain-outcome.md) | Handle uncertainty before proposing another action |
 | [Fictional contextual assistant](examples/contextual-assistant-fictional.md) | Distinguish selected scope and one-time versus recurring intent |
 
+**Focused reviewer examples:** [Card move alternatives](examples/fictional-sort-inputs.md) · [Cursor effect](examples/fictional-cursor-effect.md) · [Asynchronous save feedback](examples/fictional-async-feedback.md) · [Card Sort Kit source inspection](examples/card-sort-code-review.md).
+
 Read the [source register](validation/sources.md) for the bounded product facts and access limits. OSRIN RIN is not publicly evaluated here; no proprietary company material is included. The contextual-assistant example is fictional and must not be presented as RIN work.
 
 ## What has been checked?
 
 The kit has been **desk-reviewed against five documented product scenarios and one fictional assistant scenario**. The [validation report](validation/REPORT.md) explains the improvements that review prompted, the coverage, and the remaining gaps.
 
-Thirty author-written example records demonstrate intended use. Automated checks cover their structure and evidence references, blocked-readiness contradictions, local links and reproducible downloads. They do not establish that an AI will reliably follow a skill, that a product has a usability defect, or that the kit improves delivery outcomes. No live product accounts, transactions, participant studies or independent model evaluation were used in this release.
+There are 38 inspectable example records: the initial 30 authored walkthrough records, six focused fictional reviews and two code-scoped reviews of a pinned public Card Sort Kit commit. Automated checks cover their structure and evidence references, blocked-readiness contradictions, local links and reproducible downloads. They do not establish that an AI will reliably follow a skill, that a product has a usability defect, or that the kit improves delivery outcomes. No live product accounts, transactions, participant studies or independent model evaluation were used. The code-scoped review is explicitly separated from runtime and assistive-technology testing.
 
 To establish practical value, use the [field-test guide](validation/FIELD_TEST.md) and report the result through the contribution template. Claims should follow evidence, not the number of files or check marks.
 

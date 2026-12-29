@@ -1,0 +1,9 @@
+# Optional review record
+
+Use the repository's review envelope: schemaVersion 1; skill `review-microinteractions`; scenario; status (proposed, blocked or ready-for-review); evidence; basis (evidence IDs); artifact; openQuestions; limitations. Human-readable Markdown is the default. The artifact fields are `purpose_and_baseline`, `trigger_rules_and_states`, `feedback_and_truth`, `normal_and_reduced_motion`, `interruption_and_recovery`, `platform_fit_and_verification`, each non-empty text or an array of non-empty text.
+
+Evidence has unique id, type and summary; public-documentation also has source (HTTPS). Types: public-documentation, provided-research, provided-requirement, direct-observation, synthetic-scenario. Direct observations used by these reviewers also identify mode: screenshot, video, interactive, code, measured, assistive-technology or provided-observation. Supplied research used as observed evidence uses mode provided-observation. The mode is a description of supplied evidence, not permission to claim a test was run.
+
+Also include `reviewChecks`, an array of selected checks, not every check by default. Each entry has id, status, evidence (array of evidence IDs), rationale and verify (non-empty strings). Status is observed-issue, observed-working, risk-to-test, not-tested or not-applicable. Use IDs from references/checks.json. An observed status needs observation/research evidence in a mode supported by that check; documentation and synthetic exercises cannot establish an observed pass or defect. Not-tested and not-applicable still need an explanation.
+
+A compatible mode alone does not prove a claim: e.g. inspecting code is not a screen-reader test. No overall score, conformance certificate or efficacy assertion is supported. Blocking open questions require overall status blocked. Each question needs question, blocking (boolean), owner (or unassigned). Non-empty limitations and valid basis references are required.

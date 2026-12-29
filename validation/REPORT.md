@@ -47,3 +47,13 @@ The requester identified RIN as OSRIN's product. Its available context includes 
 Follow [FIELD_TEST.md](FIELD_TEST.md) with permitted real tasks. Record exact input, tool/model, output, independent reviewer judgments and what changed. Include unsuccessful cases and compare the work with the team's prior approach when a fair comparison is possible. Define measurements before reporting time saved or better decisions. Do not equate completed templates or checklist coverage with improved usability or shipped impact.
 
 Product facts and their limits are in [sources.md](sources.md). Recheck them before applying a platform-specific recommendation.
+
+## Inclusive UX and microinteraction reviewers
+
+Two additional skills extend the kit with 29 original scoped questions mapped to 16 selected source resources from Microsoft, Google/web.dev, Material Design, Apple, Nielsen Norman Group and W3C. The [reviewer guide](../principles/README.md) explains the source hierarchy, applicability and limits. The source registry records that the Material page body required JavaScript and only official indexed excerpts were available. Other public resources and Apple's official Markdown version were read. No third-party toolkit, poster or full article is redistributed.
+
+Three authored fictional scenarios cover input alternatives, a cursor follower and asynchronous save feedback. Each is reviewed through both new skills. The authoring assistant also inspected Card Sort Kit's pinned public source for its alternate move control, status region and cosmetic transition preference guard. Those two reviews are code-scoped; no fresh live input, preference, performance or assistive-technology test was run. The repository now contains 38 example records.
+
+Additional structural tests reject observed findings based solely on documentation or synthetic briefs, reject a screenshot-based claim of reduced-motion support, preserve untested checks and reject inflated coverage through duplicate IDs. A declared compatible evidence mode does not establish the truth of the text: source/claim quality still needs human review. These checks are not accessibility tests or evidence of model reliability.
+
+The new skills and prompts are ready for practical pilot use. A single assistant inspection is not an independent NN/g-style multi-reviewer evaluation, participant research, an accessibility conformance assessment or proof that the proposed changes improve outcomes.

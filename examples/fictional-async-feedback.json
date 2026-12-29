@@ -1,0 +1,149 @@
+[
+  {
+    "schemaVersion": 1,
+    "skill": "review-inclusive-ux",
+    "scenario": "fictional-async-feedback",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "BRIEF",
+        "type": "synthetic-scenario",
+        "summary": "Synthetic state description, not a measured defect in a named product."
+      }
+    ],
+    "basis": [
+      "BRIEF"
+    ],
+    "artifact": {
+      "task_and_people": "Save work and understand whether it is safely retained. Include people who do not see a toast, who need more time, or whose connection is unreliable.",
+      "scope_and_evidence": "Only a proposed state sequence is supplied. No service acknowledgement, accessibility implementation or persistence contract is verified.",
+      "exclusion_risks": "A success-looking cue during pending work may create the wrong expectation. A visible message alone does not establish that assistive technology receives it.",
+      "proposed_changes": "Separate request acknowledgement, pending, confirmed save, uncertain result and error. Keep a meaningful recovery path and do not rely on colour, animation or sound alone.",
+      "coverage_and_unknowns": "Status announcements, focus behaviour, work retention, reconnection and duplicate handling remain untested.",
+      "participation_and_verification_plan": "Test delayed and failed saves in an isolated prototype, inspect relevant assistive feedback, and verify how people interpret the outcome before leaving the editor."
+    },
+    "openQuestions": [
+      {
+        "question": "Which implemented prototype, platform constraints and relevant participant evidence can be inspected next?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Authored fictional walkthrough; no live behaviour, screen-reader test or participant result is claimed.",
+      "The checks record risks and unavailable tests, not a conformance verdict or an overall UX score."
+    ],
+    "reviewChecks": [
+      {
+        "id": "INC-11",
+        "status": "risk-to-test",
+        "evidence": [
+          "BRIEF"
+        ],
+        "rationale": "The supplied brief makes this concern relevant, but does not establish implemented behaviour.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "INC-13",
+        "status": "risk-to-test",
+        "evidence": [
+          "BRIEF"
+        ],
+        "rationale": "The supplied brief makes this concern relevant, but does not establish implemented behaviour.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "INC-15",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-microinteractions",
+    "scenario": "fictional-async-feedback",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "BRIEF",
+        "type": "synthetic-scenario",
+        "summary": "Synthetic state description, not a measured defect in a named product."
+      }
+    ],
+    "basis": [
+      "BRIEF"
+    ],
+    "artifact": {
+      "purpose_and_baseline": "Feedback should help the person decide whether they can leave or continue. A clear static status is preferable to a misleading success animation.",
+      "trigger_rules_and_states": "Save activation → acknowledgement → pending → authoritative success, failure or uncertain outcome. Repeated activation and returning to the page need defined behaviour.",
+      "feedback_and_truth": "Use success feedback only after the agreed successful outcome. Do not invent a progress percentage or treat a client timeout as proof that nothing was saved.",
+      "normal_and_reduced_motion": "Normal and no-motion paths must communicate the same truthful state. Use a stable pending label and suitable final status; any animation remains supplementary.",
+      "interruption_and_recovery": "Keep unsaved work where the contract supports it, inspect outcome before retrying an uncertain request, and distinguish cancelling a visual effect from cancelling the save.",
+      "platform_fit_and_verification": "Agree the result and persistence contract with Engineering. Test rapid input, latency, unknown outcome, failure, focus, reduced-motion behaviour and restrained status announcements."
+    },
+    "openQuestions": [
+      {
+        "question": "Which implemented prototype, platform constraints and relevant participant evidence can be inspected next?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Authored fictional walkthrough; no live behaviour, screen-reader test or participant result is claimed.",
+      "The checks record risks and unavailable tests, not a conformance verdict or an overall UX score."
+    ],
+    "reviewChecks": [
+      {
+        "id": "MIC-03",
+        "status": "risk-to-test",
+        "evidence": [
+          "BRIEF"
+        ],
+        "rationale": "The supplied brief makes this concern relevant, but does not establish implemented behaviour.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-04",
+        "status": "risk-to-test",
+        "evidence": [
+          "BRIEF"
+        ],
+        "rationale": "The supplied brief makes this concern relevant, but does not establish implemented behaviour.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-06",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-07",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-09",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-13",
+        "status": "risk-to-test",
+        "evidence": [
+          "BRIEF"
+        ],
+        "rationale": "The supplied brief makes this concern relevant, but does not establish implemented behaviour.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      }
+    ]
+  }
+]

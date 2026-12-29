@@ -1,0 +1,162 @@
+[
+  {
+    "schemaVersion": 1,
+    "skill": "review-inclusive-ux",
+    "scenario": "card-sort-code-review",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "CODE-MOVE",
+        "type": "direct-observation",
+        "mode": "code",
+        "summary": "Source inspection found a labelled Move to select and a change handler that moves the card and restores focus to that select. This does not establish runtime input or assistive behaviour.",
+        "source": "https://github.com/uxMary/card-sort-kit/blob/4832a0e167d46d9d283037e57295b9ce613d0a64/src/app.js#L99"
+      },
+      {
+        "id": "CODE-MOTION",
+        "type": "direct-observation",
+        "mode": "code",
+        "summary": "The inspected stylesheet declares button/card colour and border transitions inside a prefers-reduced-motion: no-preference query. This is a code-scoped observation, not a test of every component or user preference path.",
+        "source": "https://github.com/uxMary/card-sort-kit/blob/4832a0e167d46d9d283037e57295b9ce613d0a64/styles.css#L6"
+      },
+      {
+        "id": "CODE-STATUS",
+        "type": "direct-observation",
+        "mode": "code",
+        "summary": "The document contains a polite status region and the move handler updates its text. No screen reader was run in this review.",
+        "source": "https://github.com/uxMary/card-sort-kit/blob/4832a0e167d46d9d283037e57295b9ce613d0a64/index.html#L16"
+      }
+    ],
+    "basis": [
+      "CODE-MOVE",
+      "CODE-MOTION",
+      "CODE-STATUS"
+    ],
+    "artifact": {
+      "task_and_people": "Place a card into a group, including people who do not use precise dragging. No participant research was supplied.",
+      "scope_and_evidence": "Read-only inspection of the pinned public source: app.js card markup/move handler, index.html status region and styles.css preference guard. No fresh live keyboard, pointer or assistive-technology test was run.",
+      "exclusion_risks": "The code has an alternate control path. Runtime keyboard operation, single-pointer non-drag operation, focus visibility, target geometry and announcement quality still need checking.",
+      "proposed_changes": "Retain the labelled alternate operation and avoid declaring the complete dragging criterion satisfied from source inspection alone. Verify the task under each relevant input path before changing the pattern.",
+      "coverage_and_unknowns": "Observed source provisions are separated from untested user-facing behaviour. No conformance or inclusive-outcome claim follows.",
+      "participation_and_verification_plan": "Exercise an actual study with keyboard and non-drag pointer input separately; inspect screen-reader announcements, zoom/focus and relevant participant understanding."
+    },
+    "openQuestions": [
+      {
+        "question": "What happens in the actual keyboard, non-drag pointer, preference and assistive-technology paths?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Source-code inspection only, at the pinned commit. No fresh live or assistive-technology test was performed.",
+      "Observed-working means the specified code provision was found; it is not a full criterion, task or conformance pass."
+    ],
+    "reviewChecks": [
+      {
+        "id": "INC-03",
+        "status": "observed-working",
+        "evidence": [
+          "CODE-MOVE"
+        ],
+        "rationale": "Code-scoped observation only: a labelled alternative and handler exist. This is not a passed keyboard, pointer or WCAG task test.",
+        "verify": "Run both actual input paths separately and inspect usability and all applicable exceptions."
+      },
+      {
+        "id": "INC-04",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No runtime focus visibility or overlay behaviour was inspected.",
+        "verify": "Check focus at relevant viewport and zoom."
+      },
+      {
+        "id": "INC-13",
+        "status": "not-tested",
+        "evidence": [
+          "CODE-STATUS"
+        ],
+        "rationale": "A declared status region does not prove the right announcement occurs in an assistive-technology experience.",
+        "verify": "Test material status updates with the relevant assistive technology and task."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-microinteractions",
+    "scenario": "card-sort-code-review",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "CODE-MOVE",
+        "type": "direct-observation",
+        "mode": "code",
+        "summary": "Source inspection found a labelled Move to select and a change handler that moves the card and restores focus to that select. This does not establish runtime input or assistive behaviour.",
+        "source": "https://github.com/uxMary/card-sort-kit/blob/4832a0e167d46d9d283037e57295b9ce613d0a64/src/app.js#L99"
+      },
+      {
+        "id": "CODE-MOTION",
+        "type": "direct-observation",
+        "mode": "code",
+        "summary": "The inspected stylesheet declares button/card colour and border transitions inside a prefers-reduced-motion: no-preference query. This is a code-scoped observation, not a test of every component or user preference path.",
+        "source": "https://github.com/uxMary/card-sort-kit/blob/4832a0e167d46d9d283037e57295b9ce613d0a64/styles.css#L6"
+      },
+      {
+        "id": "CODE-STATUS",
+        "type": "direct-observation",
+        "mode": "code",
+        "summary": "The document contains a polite status region and the move handler updates its text. No screen reader was run in this review.",
+        "source": "https://github.com/uxMary/card-sort-kit/blob/4832a0e167d46d9d283037e57295b9ce613d0a64/index.html#L16"
+      }
+    ],
+    "basis": [
+      "CODE-MOVE",
+      "CODE-MOTION",
+      "CODE-STATUS"
+    ],
+    "artifact": {
+      "purpose_and_baseline": "The task can be understood through stable card placement and explicit feedback. Additional movement is not justified by this inspection.",
+      "trigger_rules_and_states": "Source shows the move command updates placement, restores focus to the same select and writes a status message. No complete runtime state sequence was measured here.",
+      "feedback_and_truth": "The code updates the status region after the local placement change. That is not evidence of a remote collection or service outcome.",
+      "normal_and_reduced_motion": "The inspected colour/border transition rule is conditional on no-preference. Retain the stable fallback; test actual settings and any other components before claiming general support.",
+      "interruption_and_recovery": "Check rapid moves, selecting a different group and return focus in a live task. The inspected cosmetic transitions should not be treated as an execution gate.",
+      "platform_fit_and_verification": "Use the existing quiet pattern. The declared duration is an implementation choice, not a universal guideline. Verify runtime preference response, focus and announcements before suggesting extra motion."
+    },
+    "openQuestions": [
+      {
+        "question": "What happens in the actual keyboard, non-drag pointer, preference and assistive-technology paths?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Source-code inspection only, at the pinned commit. No fresh live or assistive-technology test was performed.",
+      "Observed-working means the specified code provision was found; it is not a full criterion, task or conformance pass."
+    ],
+    "reviewChecks": [
+      {
+        "id": "MIC-07",
+        "status": "observed-working",
+        "evidence": [
+          "CODE-MOTION"
+        ],
+        "rationale": "Code-scoped observation: the inspected cosmetic transition is gated by the preference query. This is not a claim about all motion or runtime behaviour.",
+        "verify": "Exercise both settings and inspect other components and state feedback."
+      },
+      {
+        "id": "MIC-09",
+        "status": "not-tested",
+        "evidence": [
+          "CODE-STATUS"
+        ],
+        "rationale": "The markup and text update exist, but announcement and focus experience were not tested.",
+        "verify": "Exercise the task with keyboard and appropriate assistive technology."
+      },
+      {
+        "id": "MIC-12",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No performance, frame, device or service measurements were made.",
+        "verify": "Measure only if performance is relevant, on a representative device and task."
+      }
+    ]
+  }
+]

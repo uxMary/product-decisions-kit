@@ -5,7 +5,14 @@
     "source": "supabase-tables",
     "ask": "Hypothetical request: add a wizard that fixes an empty table result automatically.",
     "test": "Ask representative developers to diagnose a synthetic empty-result case under two specified roles; observe the explanation they form and the next action, without changing production permissions.",
-    "non_goals": "No automatic privilege changes, policy bypass, new SQL engine or claim that the current dashboard is defective."
+    "non_goals": "No automatic privilege changes, policy bypass, new SQL engine or claim that the current dashboard is defective.",
+    "skills": [
+      "frame-product-problem",
+      "review-product-workflows",
+      "research-to-priorities",
+      "review-ai-interactions",
+      "prepare-design-delivery"
+    ]
   },
   {
     "id": "kit-draft-live",
@@ -13,7 +20,14 @@
     "source": "kit-automations",
     "ask": "Hypothetical request: make editing a live subscriber automation feel faster.",
     "test": "Use a synthetic automation and ask a creator to explain which version is running before and after a proposed publication. No emails or subscriber records are used.",
-    "non_goals": "No real sends, blanket rollback promise, automatic publication or assumption about how every in-flight subscriber is handled."
+    "non_goals": "No real sends, blanket rollback promise, automatic publication or assumption about how every in-flight subscriber is handled.",
+    "skills": [
+      "frame-product-problem",
+      "review-product-workflows",
+      "research-to-priorities",
+      "review-ai-interactions",
+      "prepare-design-delivery"
+    ]
   },
   {
     "id": "claude-connector-action",
@@ -21,7 +35,14 @@
     "source": "claude-connectors",
     "ask": "Hypothetical request: let an assistant turn a conversation summary into an action in a connected service.",
     "test": "Use a fictional connected task list to ask a person what will change, under whose authority, and what the result means. Run no external tool or connector.",
-    "non_goals": "No connector installation, credential collection, claims about all Claude confirmation settings, or assertions that a production action was performed."
+    "non_goals": "No connector installation, credential collection, claims about all Claude confirmation settings, or assertions that a production action was performed.",
+    "skills": [
+      "frame-product-problem",
+      "review-product-workflows",
+      "research-to-priorities",
+      "review-ai-interactions",
+      "prepare-design-delivery"
+    ]
   },
   {
     "id": "maps-offline-context",
@@ -29,7 +50,14 @@
     "source": "maps-offline",
     "ask": "Hypothetical request: make an offline journey feel exactly like an online journey.",
     "test": "Review a synthetic planning flow at rest with a route inside and outside specified downloaded coverage. Do not test while driving or use anyone’s real location.",
-    "non_goals": "No real navigation, current traffic claim, live routing test, location collection or new AI feature."
+    "non_goals": "No real navigation, current traffic claim, live routing test, location collection or new AI feature.",
+    "skills": [
+      "frame-product-problem",
+      "review-product-workflows",
+      "research-to-priorities",
+      "review-ai-interactions",
+      "prepare-design-delivery"
+    ]
   },
   {
     "id": "pay-uncertain-outcome",
@@ -37,7 +65,14 @@
     "source": "pay-processing",
     "ask": "Hypothetical request: add a prominent retry action whenever a payment takes too long.",
     "test": "Use synthetic transaction states in a non-transactional prototype. Ask what a person believes happened and what they would do next; do not initiate or retry a payment.",
-    "non_goals": "No real money movement, refund timing promise, cancellation guarantee, financial advice or assertion that the live app lacks a safeguard."
+    "non_goals": "No real money movement, refund timing promise, cancellation guarantee, financial advice or assertion that the live app lacks a safeguard.",
+    "skills": [
+      "frame-product-problem",
+      "review-product-workflows",
+      "research-to-priorities",
+      "review-ai-interactions",
+      "prepare-design-delivery"
+    ]
   },
   {
     "id": "contextual-assistant-fictional",
@@ -45,6 +80,61 @@
     "source": null,
     "ask": "Fictional exercise: let a person request an action for selected records and decide whether it should run once or recur.",
     "test": "Use dummy records and a non-executing prototype. Ask a person to explain the selected scope, run frequency and next consequence, then change the selection.",
-    "non_goals": "No company-specific rules, customer data, actual recurring jobs or backend enforcement claims."
+    "non_goals": "No company-specific rules, customer data, actual recurring jobs or backend enforcement claims.",
+    "skills": [
+      "frame-product-problem",
+      "review-product-workflows",
+      "research-to-priorities",
+      "review-ai-interactions",
+      "prepare-design-delivery"
+    ]
+  },
+  {
+    "id": "fictional-sort-inputs",
+    "product": "Fictional review scenario",
+    "source": null,
+    "ask": "Review a fictional sorting board described in a brief: cards move by dragging or a labelled Move to control. There is no live implementation or user study supplied.",
+    "test": "Inspect a permitted implementation and relevant input/preference paths; no live test was performed here.",
+    "non_goals": "No claimed conformance, live audit, motion performance measurement or participant result.",
+    "skills": [
+      "review-inclusive-ux",
+      "review-microinteractions"
+    ]
+  },
+  {
+    "id": "fictional-cursor-effect",
+    "product": "Fictional review scenario",
+    "source": null,
+    "ask": "A fictional website brief proposes a continuously moving shape following the pointer as a brand detail. Review it without a recording, code or task data.",
+    "test": "Inspect a permitted implementation and relevant input/preference paths; no live test was performed here.",
+    "non_goals": "No claimed conformance, live audit, motion performance measurement or participant result.",
+    "skills": [
+      "review-inclusive-ux",
+      "review-microinteractions"
+    ]
+  },
+  {
+    "id": "fictional-async-feedback",
+    "product": "Fictional review scenario",
+    "source": null,
+    "ask": "A fictional editor animates a check mark after Save is pressed while the remote save can still be pending. Review the proposed states; no service or recording is supplied.",
+    "test": "Inspect a permitted implementation and relevant input/preference paths; no live test was performed here.",
+    "non_goals": "No claimed conformance, live audit, motion performance measurement or participant result.",
+    "skills": [
+      "review-inclusive-ux",
+      "review-microinteractions"
+    ]
+  },
+  {
+    "id": "card-sort-code-review",
+    "product": "Card Sort Kit public source",
+    "source": null,
+    "ask": "Inspect the alternate card-move control, status region and cosmetic transition preference guard in a pinned public commit.",
+    "test": "Read-only source inspection was performed. Runtime input, preference and assistive-technology paths remain untested in this review.",
+    "non_goals": "No live accessibility audit, performance measurement, participant evidence or conformance claim.",
+    "skills": [
+      "review-inclusive-ux",
+      "review-microinteractions"
+    ]
   }
 ]

@@ -16,3 +16,5 @@ Use the checks relevant to the specified task. These are original review questio
 | End-to-end completion | Does the user know the result and the next action, including help? | Outcome verification and support hand-off |
 
 Use findings with: task/state, evidence, affected actor, consequence, proposal and verification. Label severity as provisional when occurrence or exposure is unknown. Record not-tested separately from not-applicable. Do not average check marks into an invented usability score.
+
+For focused follow-up, use the [inclusive UX reviewer](../skills/review-inclusive-ux/SKILL.md) or [microinteraction reviewer](../skills/review-microinteractions/SKILL.md). The [reviewer guide](../principles/README.md) explains evidence limits and credited sources.

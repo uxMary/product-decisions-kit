@@ -1,0 +1,145 @@
+[
+  {
+    "schemaVersion": 1,
+    "skill": "review-inclusive-ux",
+    "scenario": "fictional-cursor-effect",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "BRIEF",
+        "type": "synthetic-scenario",
+        "summary": "Synthetic proposal only. No existing site, frame rate or motion preference implementation was inspected."
+      }
+    ],
+    "basis": [
+      "BRIEF"
+    ],
+    "artifact": {
+      "task_and_people": "Read the page and choose a navigation action. Consider pointer visibility, motion sensitivity, attention, touch use and keyboard use without assuming one pattern fits everyone.",
+      "scope_and_evidence": "A textual proposal is available. There is no evidence that the effect obscures content, harms performance or has actually caused difficulty.",
+      "exclusion_risks": "A decorative follower could compete with focus or obscure a control; treat that as a risk to test, not proof that cursor effects are always bad.",
+      "proposed_changes": "Compare the standard pointer with a simplified optional effect. Keep the normal pointer and control states understandable and preserve the full task without the effect.",
+      "coverage_and_unknowns": "Actual overlap, preference response, hit testing, keyboard focus, touch behaviour, performance and participant reactions are unknown.",
+      "participation_and_verification_plan": "Inspect a prototype with representative input methods and motion settings, then discuss actual task interference with relevant participants. Do not simulate a disability as research evidence."
+    },
+    "openQuestions": [
+      {
+        "question": "Which implemented prototype, platform constraints and relevant participant evidence can be inspected next?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Authored fictional walkthrough; no live behaviour, screen-reader test or participant result is claimed.",
+      "The checks record risks and unavailable tests, not a conformance verdict or an overall UX score."
+    ],
+    "reviewChecks": [
+      {
+        "id": "INC-01",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "INC-04",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "INC-16",
+        "status": "risk-to-test",
+        "evidence": [
+          "BRIEF"
+        ],
+        "rationale": "The supplied brief makes this concern relevant, but does not establish implemented behaviour.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-microinteractions",
+    "scenario": "fictional-cursor-effect",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "BRIEF",
+        "type": "synthetic-scenario",
+        "summary": "Synthetic proposal only. No existing site, frame rate or motion preference implementation was inspected."
+      }
+    ],
+    "basis": [
+      "BRIEF"
+    ],
+    "artifact": {
+      "purpose_and_baseline": "The proposed benefit is brand expression, not a demonstrated task need. Recommend comparing it with a standard-pointer, no-effect baseline; removal is a legitimate outcome.",
+      "trigger_rules_and_states": "Define entry, movement, idle, exit, touch and keyboard behaviour before proposing more effects. Do not create a fake cursor or hide the normal pointer as an unreviewed assumption.",
+      "feedback_and_truth": "Keep hover, focus and activation feedback attached to the actual controls. The follower must not imply that an action has been selected or completed.",
+      "normal_and_reduced_motion": "If retained, limit the effect to a meaningful, optional scope and provide a stable no-effect version when reduced motion is requested. A fade is not mandatory.",
+      "interruption_and_recovery": "The effect must not capture pointer input, delay actions or obscure controls. Its absence should leave the same usable page and standard pointer.",
+      "platform_fit_and_verification": "Test actual overlap, frequent use, touch absence, keyboard focus, reduced motion and performance on a representative lower-powered device. Classify automatic versus interaction-triggered motion before applying a criterion."
+    },
+    "openQuestions": [
+      {
+        "question": "Which implemented prototype, platform constraints and relevant participant evidence can be inspected next?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Authored fictional walkthrough; no live behaviour, screen-reader test or participant result is claimed.",
+      "The checks record risks and unavailable tests, not a conformance verdict or an overall UX score."
+    ],
+    "reviewChecks": [
+      {
+        "id": "MIC-01",
+        "status": "risk-to-test",
+        "evidence": [
+          "BRIEF"
+        ],
+        "rationale": "The supplied brief makes this concern relevant, but does not establish implemented behaviour.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-05",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-07",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-10",
+        "status": "risk-to-test",
+        "evidence": [
+          "BRIEF"
+        ],
+        "rationale": "The supplied brief makes this concern relevant, but does not establish implemented behaviour.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-11",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      },
+      {
+        "id": "MIC-12",
+        "status": "not-tested",
+        "evidence": [],
+        "rationale": "No relevant direct evidence was supplied for this check.",
+        "verify": "Inspect the appropriate implemented state and input/preference context; keep the scope and remaining uncertainty explicit."
+      }
+    ]
+  }
+]

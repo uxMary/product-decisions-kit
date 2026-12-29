@@ -1,0 +1,236 @@
+[
+  {
+    "id": "INC-01",
+    "skill": "review-inclusive-ux",
+    "title": "Exclusion and participation",
+    "question": "Who may be excluded from this task, and whose actual experience has informed the decision? Do not simulate a disability and call it lived-experience evidence.",
+    "sources": [
+      "ms-inclusive"
+    ],
+    "observedModes": [
+      "provided-observation",
+      "interactive"
+    ]
+  },
+  {
+    "id": "INC-02",
+    "skill": "review-inclusive-ux",
+    "title": "Comparable task value",
+    "question": "Can people reach the same meaningful outcome through a method that suits them, rather than receiving a reduced-value alternative?",
+    "sources": [
+      "google-inclusive",
+      "ms-inclusive"
+    ],
+    "observedModes": [
+      "provided-observation",
+      "interactive"
+    ]
+  },
+  {
+    "id": "INC-03",
+    "skill": "review-inclusive-ux",
+    "title": "Input alternatives",
+    "question": "Inspect keyboard operation and a suitable non-drag pointer operation separately. A keyboard-only alternative does not settle the dragging criterion.",
+    "sources": [
+      "wcag22",
+      "wcag-drag"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "assistive-technology"
+    ]
+  },
+  {
+    "id": "INC-04",
+    "skill": "review-inclusive-ux",
+    "title": "Focus and navigation",
+    "question": "Can the person track keyboard focus, enter and leave overlays, and return to the task? Check obscuration at the relevant layout and zoom; do not infer behaviour from a still image.",
+    "sources": [
+      "wcag22",
+      "wcag-focus"
+    ],
+    "observedModes": [
+      "interactive",
+      "assistive-technology"
+    ]
+  },
+  {
+    "id": "INC-05",
+    "skill": "review-inclusive-ux",
+    "title": "Names and semantics",
+    "question": "Are controls and relationships meaningful in the implemented accessibility tree? Visible labels alone do not prove accessible names or reading order.",
+    "sources": [
+      "wcag22"
+    ],
+    "observedModes": [
+      "code",
+      "assistive-technology"
+    ]
+  },
+  {
+    "id": "INC-06",
+    "skill": "review-inclusive-ux",
+    "title": "Colour and contrast",
+    "question": "Is meaning available beyond colour? Measure relevant text/control contrast with actual values and states; an image-based estimate is not a verified ratio.",
+    "sources": [
+      "wcag22"
+    ],
+    "observedModes": [
+      "measured",
+      "interactive",
+      "assistive-technology"
+    ]
+  },
+  {
+    "id": "INC-07",
+    "skill": "review-inclusive-ux",
+    "title": "Targets and layout",
+    "question": "Check target geometry in CSS units and the applicable exceptions. Do not turn one platform target guideline into a universal web rule.",
+    "sources": [
+      "wcag-target",
+      "wcag22"
+    ],
+    "observedModes": [
+      "measured",
+      "code",
+      "interactive"
+    ]
+  },
+  {
+    "id": "INC-08",
+    "skill": "review-inclusive-ux",
+    "title": "Comprehension and cognitive load",
+    "question": "Are labels, instructions and grouping understandable for the intended audience? Invite people with relevant experience rather than treating a reading-level score as proof.",
+    "sources": [
+      "ms-inclusive",
+      "google-inclusive",
+      "nng-heuristics",
+      "nng-evaluation"
+    ],
+    "observedModes": [
+      "provided-observation",
+      "interactive"
+    ]
+  },
+  {
+    "id": "INC-09",
+    "skill": "review-inclusive-ux",
+    "title": "Forms and authentication",
+    "question": "Review labels, error recovery, re-entry burden and login assistance without requesting passwords or weakening security. Check the applicable authentication criterion and exceptions.",
+    "sources": [
+      "wcag-auth",
+      "wcag22"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "assistive-technology"
+    ]
+  },
+  {
+    "id": "INC-10",
+    "skill": "review-inclusive-ux",
+    "title": "Language and cultural context",
+    "question": "What language, naming, formatting, direction and terminology contexts matter? Do not infer a person’s abilities or literacy from nationality.",
+    "sources": [
+      "google-inclusive",
+      "ms-inclusive"
+    ],
+    "observedModes": [
+      "provided-observation",
+      "interactive",
+      "code"
+    ]
+  },
+  {
+    "id": "INC-11",
+    "skill": "review-inclusive-ux",
+    "title": "Time and interruptions",
+    "question": "What happens when someone needs longer, changes input method or returns after interruption? Inspect actual timeout and persistence behaviour.",
+    "sources": [
+      "wcag22",
+      "google-inclusive"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "provided-observation"
+    ]
+  },
+  {
+    "id": "INC-12",
+    "skill": "review-inclusive-ux",
+    "title": "Environment and resources",
+    "question": "Can the meaningful task survive relevant slow-network, offline, small-screen or assisted-use contexts? State what has not been tested.",
+    "sources": [
+      "google-inclusive"
+    ],
+    "observedModes": [
+      "interactive",
+      "provided-observation"
+    ]
+  },
+  {
+    "id": "INC-13",
+    "skill": "review-inclusive-ux",
+    "title": "Status and recovery",
+    "question": "Is waiting, success, uncertainty and failure understandable without colour or sound alone, with suitable programmatic feedback? A visual toast does not establish announcement.",
+    "sources": [
+      "wcag-status",
+      "wcag22",
+      "nng-heuristics"
+    ],
+    "observedModes": [
+      "interactive",
+      "code",
+      "assistive-technology"
+    ]
+  },
+  {
+    "id": "INC-14",
+    "skill": "review-inclusive-ux",
+    "title": "Choice and agency",
+    "question": "Are choices understandable and genuine, with a way to inspect consequences and recover where possible? Do not assume every action is reversible.",
+    "sources": [
+      "ms-inclusive",
+      "google-inclusive",
+      "nng-heuristics"
+    ],
+    "observedModes": [
+      "interactive",
+      "provided-observation"
+    ]
+  },
+  {
+    "id": "INC-15",
+    "skill": "review-inclusive-ux",
+    "title": "Sensory and media alternatives",
+    "question": "Is essential information available without depending solely on hearing, motion or a decorative cue? Check the actual media and context.",
+    "sources": [
+      "wcag22",
+      "apple-motion"
+    ],
+    "observedModes": [
+      "interactive",
+      "assistive-technology",
+      "video"
+    ]
+  },
+  {
+    "id": "INC-16",
+    "skill": "review-inclusive-ux",
+    "title": "Motion and attention",
+    "question": "Route purposeful-feedback and reduced-motion questions to the microinteraction reviewer; check automatic versus interaction-triggered motion separately.",
+    "sources": [
+      "wcag-motion",
+      "wcag-pause",
+      "apple-motion"
+    ],
+    "observedModes": [
+      "interactive",
+      "video",
+      "code"
+    ]
+  }
+]
