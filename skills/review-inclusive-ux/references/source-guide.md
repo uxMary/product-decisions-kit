@@ -117,4 +117,3 @@ Use broad principles to investigate task clarity, control and recovery; context 
 Type: evaluation-method. Reviewed: 2026-12-29. Access: public article reviewed.
 
 Bound the review and compare independent evaluations when available. Expert inspection complements rather than replaces participant research.
-

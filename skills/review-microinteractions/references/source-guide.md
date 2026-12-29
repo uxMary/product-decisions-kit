@@ -109,4 +109,3 @@ Assess whether motion explains feedback or relationships, rather than merely fil
 Type: heuristic-guidance. Reviewed: 2026-12-29. Access: public article reviewed.
 
 Timing, perceived delay, movement and repeated exposure affect execution; recommendations need context and preference support.
-
