@@ -1,0 +1,242 @@
+[
+  {
+    "schemaVersion": 1,
+    "skill": "frame-product-problem",
+    "scenario": "supabase-data-context",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a wizard that fixes an empty table result automatically."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://supabase.com/docs/guides/database/tables"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "request": "Hypothetical request: add a wizard that fixes an empty table result automatically.",
+      "user_problem": "A person may confuse a data problem with an access-context problem. Establish which task and role produced the empty result before choosing a wizard.",
+      "affected_people": "A developer building an application; the application user whose data access differs from the developer’s dashboard context.",
+      "system_context": "Trace the application request, active role, expected records and documented access rules. Do not equate a successful owner-context query with the application user’s access.",
+      "options": [
+        "Improve contextual diagnosis and help without changing access rules.",
+        "Prototype a guided explanation that distinguishes no matching data, unavailable access and request failure.",
+        "Retain the existing path if research shows the issue is elsewhere."
+      ],
+      "smallest_test": "Ask representative developers to diagnose a synthetic empty-result case under two specified roles; observe the explanation they form and the next action, without changing production permissions.",
+      "out_of_scope": "No automatic privilege changes, policy bypass, new SQL engine or claim that the current dashboard is defective.",
+      "measurement_plan": "Propose measuring correct diagnosis and completion of the permitted task in a pilot. Baseline, target and production exposure are unknown."
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-product-workflows",
+    "scenario": "supabase-data-context",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a wizard that fixes an empty table result automatically."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://supabase.com/docs/guides/database/tables"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "task_scope": "Hypothetical request: add a wizard that fixes an empty table result automatically.",
+      "actors_and_states": [
+        "A developer building an application; the application user whose data access differs from the developer’s dashboard context.",
+        "Request not started → loading → empty result / error / permitted data → explanation or escalation; include role changes and stale results."
+      ],
+      "risks_to_inspect": "Risk to inspect: an empty result could be described as missing data when it actually depends on context. Occurrence and current UI treatment are uninspected.",
+      "recovery": "Preserve the task and show the relevant context; ask the responsible engineer to confirm the access contract before suggesting a fix.",
+      "accessibility_checks": "Test keyboard access to diagnosis details, meaningful empty/error text and status announcements; this is a test plan, not an accessibility pass.",
+      "coverage": "Documentation and a hypothetical task only. No live screens, keyboard test, system result or participant behaviour was observed.",
+      "verification_plan": [
+        "Ask representative developers to diagnose a synthetic empty-result case under two specified roles; observe the explanation they form and the next action, without changing production permissions.",
+        "Engineering must define the diagnostic signals and role-specific test contract before implementation can be approved."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "research-to-priorities",
+    "scenario": "supabase-data-context",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a wizard that fixes an empty table result automatically."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://supabase.com/docs/guides/database/tables"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "evidence_inventory": "No interviews, analytics or customer findings were supplied. Platform documentation (if listed) constrains the exercise; it is not research evidence.",
+      "opportunities": "A person may confuse a data problem with an access-context problem. Establish which task and role produced the empty result before choosing a wizard.",
+      "provisional_priorities": "First distinguish the causes with users and Engineering; postpone a permission-changing wizard. This is a proposed sequencing decision, not an agreed roadmap.",
+      "workshop_plan": "Proposed 30-minute decision workshop: pre-read the task and evidence limits; identify the disputed assumption; compare options with Product and Engineering; agree the next small test, an owner and a revisit trigger. The workshop has not occurred.",
+      "agreements_and_dissent": "Possible disagreement: a stakeholder wants fewer steps while Engineering needs explicit role context. Resolve the disputed need through a small diagnosis task; no stakeholder position is presented as an actual quote. No actual agreement or dissent has been recorded.",
+      "ownership": "Unassigned. Seek the relevant Product, Engineering and Research partners; no named person has committed.",
+      "revisit_trigger": "Revisit after the small test or an authoritative system contract changes; do not invent a delivery date."
+    },
+    "openQuestions": [
+      {
+        "question": "Engineering must define the diagnostic signals and role-specific test contract before implementation can be approved.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-ai-interactions",
+    "scenario": "supabase-data-context",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a wizard that fixes an empty table result automatically."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://supabase.com/docs/guides/database/tables"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "ai_role": "AI is optional for explaining a supplied diagnosis. It should not infer or modify access rules autonomously in this proposed scope.",
+      "context_and_authority": "Read-only, role-scoped context only; any proposed change is separate from permission and execution. Backend access remains authoritative.",
+      "proposal_approval_execution": "Request not started → loading → empty result / error / permitted data → explanation or escalation; include role changes and stale results.",
+      "controls": "If AI suggests a consequential change, show its intended scope and require an appropriate authorised review; do not add confirmation to every harmless explanatory read.",
+      "failure_and_recovery": "Preserve the task and show the relevant context; ask the responsible engineer to confirm the access contract before suggesting a fix.",
+      "verification_plan": [
+        "Ask representative developers to diagnose a synthetic empty-result case under two specified roles; observe the explanation they form and the next action, without changing production permissions.",
+        "Engineering must define the diagnostic signals and role-specific test contract before implementation can be approved."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "prepare-design-delivery",
+    "scenario": "supabase-data-context",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a wizard that fixes an empty table result automatically."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://supabase.com/docs/guides/database/tables"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "delivery_slice": "Proposed: a reviewable prototype for the defined task, with external effects simulated; implementation is not approved.",
+      "non_goals": "No automatic privilege changes, policy bypass, new SQL engine or claim that the current dashboard is defective.",
+      "acceptance_criteria": [
+        "Given a synthetic empty application result, when the diagnosis is displayed, the active role and result context are distinguishable from a dashboard owner query.",
+        "Given an unresolved access contract, when a change is suggested, the interface does not silently expand access or claim the data is missing."
+      ],
+      "state_and_pattern_coverage": [
+        "Request not started → loading → empty result / error / permitted data → explanation or escalation; include role changes and stale results.",
+        "Test keyboard access to diagnosis details, meaningful empty/error text and status announcements; this is a test plan, not an accessibility pass.",
+        "Reuse established patterns where appropriate; no component-library inspection or adoption is claimed."
+      ],
+      "dependencies": "Engineering must define the diagnostic signals and role-specific test contract before implementation can be approved.",
+      "release_checks": "Before release, verify the agreed contracts, role and failure cases, accessible interactions and authoritative outcomes in an authorised test environment. None of those live checks have been performed here.",
+      "measurement_plan": "Propose measuring correct diagnosis and completion of the permitted task in a pilot. Baseline, target and production exposure are unknown."
+    },
+    "openQuestions": [
+      {
+        "question": "Engineering must define the diagnostic signals and role-specific test contract before implementation can be approved.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  }
+]

@@ -1,0 +1,207 @@
+[
+  {
+    "schemaVersion": 1,
+    "skill": "frame-product-problem",
+    "scenario": "contextual-assistant-fictional",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Fictional exercise: let a person request an action for selected records and decide whether it should run once or recur."
+      }
+    ],
+    "basis": [
+      "SCENARIO"
+    ],
+    "artifact": {
+      "request": "Fictional exercise: let a person request an action for selected records and decide whether it should run once or recur.",
+      "user_problem": "Clarify intent, selected scope and persistence before treating a conversational request as an executable plan.",
+      "affected_people": "An operator, a reviewer and people affected by the eventual external changes.",
+      "system_context": "This is an original fictional example, not OSRIN RIN documentation, code or a claim about its implementation.",
+      "options": [
+        "Show an editable one-time plan before any external effect.",
+        "Separate recurring intent with inspectable scope and a way to stop it.",
+        "Use a manual workflow if the action cannot be verified or controlled."
+      ],
+      "smallest_test": "Use dummy records and a non-executing prototype. Ask a person to explain the selected scope, run frequency and next consequence, then change the selection.",
+      "out_of_scope": "No company-specific rules, customer data, actual recurring jobs or backend enforcement claims.",
+      "measurement_plan": "Propose evaluating correct understanding of scope and recurrence in a pilot. There are no measured results."
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-product-workflows",
+    "scenario": "contextual-assistant-fictional",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Fictional exercise: let a person request an action for selected records and decide whether it should run once or recur."
+      }
+    ],
+    "basis": [
+      "SCENARIO"
+    ],
+    "artifact": {
+      "task_scope": "Fictional exercise: let a person request an action for selected records and decide whether it should run once or recur.",
+      "actors_and_states": [
+        "An operator, a reviewer and people affected by the eventual external changes.",
+        "Select scope → describe intent → proposed plan → inspect/edit → one-time or recurring decision → execution boundary → verified result / partial failure / unknown outcome."
+      ],
+      "risks_to_inspect": "Risk to inspect: a person could assume only the visible record is affected while a broader or recurring action is proposed. This is a fictional risk, not a product defect.",
+      "recovery": "Preserve the proposed plan, reconcile uncertain external effects and provide a route to inspect or stop future recurrence if that capability is implemented.",
+      "accessibility_checks": "Test keyboard access to scope details, clear recurrence labels and meaningful progress/error states in the dummy prototype.",
+      "coverage": "Documentation and a hypothetical task only. No live screens, keyboard test, system result or participant behaviour was observed.",
+      "verification_plan": [
+        "Use dummy records and a non-executing prototype. Ask a person to explain the selected scope, run frequency and next consequence, then change the selection.",
+        "The execution identity, authorisation, recurrence storage and outcome contract are unspecified; the design is not ready for release."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "research-to-priorities",
+    "scenario": "contextual-assistant-fictional",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Fictional exercise: let a person request an action for selected records and decide whether it should run once or recur."
+      }
+    ],
+    "basis": [
+      "SCENARIO"
+    ],
+    "artifact": {
+      "evidence_inventory": "No interviews, analytics or customer findings were supplied. Platform documentation (if listed) constrains the exercise; it is not research evidence.",
+      "opportunities": "Clarify intent, selected scope and persistence before treating a conversational request as an executable plan.",
+      "provisional_priorities": "Propose establishing scope, persistence and verification before broadening autonomy. All priorities and roles are provisional.",
+      "workshop_plan": "Proposed 30-minute decision workshop: pre-read the task and evidence limits; identify the disputed assumption; compare options with Product and Engineering; agree the next small test, an owner and a revisit trigger. The workshop has not occurred.",
+      "agreements_and_dissent": "Fictional tension: speed versus an understandable action scope. Test the smallest review that explains material consequences rather than adding repeated prompts everywhere. No actual agreement or dissent has been recorded.",
+      "ownership": "Unassigned. Seek the relevant Product, Engineering and Research partners; no named person has committed.",
+      "revisit_trigger": "Revisit after the small test or an authoritative system contract changes; do not invent a delivery date."
+    },
+    "openQuestions": [
+      {
+        "question": "The execution identity, authorisation, recurrence storage and outcome contract are unspecified; the design is not ready for release.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-ai-interactions",
+    "scenario": "contextual-assistant-fictional",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Fictional exercise: let a person request an action for selected records and decide whether it should run once or recur."
+      }
+    ],
+    "basis": [
+      "SCENARIO"
+    ],
+    "artifact": {
+      "ai_role": "AI interprets a request into an editable proposal; the exercise does not perform the action.",
+      "context_and_authority": "Selected scope, execution identity and recurring permission are separate decisions. Approval text alone is not backend enforcement.",
+      "proposal_approval_execution": "Select scope → describe intent → proposed plan → inspect/edit → one-time or recurring decision → execution boundary → verified result / partial failure / unknown outcome.",
+      "controls": "Consequential actions need an appropriate review of scope and recurrence; harmless reads do not need repeated gates.",
+      "failure_and_recovery": "Preserve the proposed plan, reconcile uncertain external effects and provide a route to inspect or stop future recurrence if that capability is implemented.",
+      "verification_plan": [
+        "Use dummy records and a non-executing prototype. Ask a person to explain the selected scope, run frequency and next consequence, then change the selection.",
+        "The execution identity, authorisation, recurrence storage and outcome contract are unspecified; the design is not ready for release."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "prepare-design-delivery",
+    "scenario": "contextual-assistant-fictional",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Fictional exercise: let a person request an action for selected records and decide whether it should run once or recur."
+      }
+    ],
+    "basis": [
+      "SCENARIO"
+    ],
+    "artifact": {
+      "delivery_slice": "Proposed: a reviewable prototype for the defined task, with external effects simulated; implementation is not approved.",
+      "non_goals": "No company-specific rules, customer data, actual recurring jobs or backend enforcement claims.",
+      "acceptance_criteria": [
+        "Given selected dummy records, when a plan is shown, the affected scope and one-time or recurring intent are visible and editable.",
+        "Given changed scope or an uncertain result, when execution would resume, the proposal is reconciled before any duplicate external effect."
+      ],
+      "state_and_pattern_coverage": [
+        "Select scope → describe intent → proposed plan → inspect/edit → one-time or recurring decision → execution boundary → verified result / partial failure / unknown outcome.",
+        "Test keyboard access to scope details, clear recurrence labels and meaningful progress/error states in the dummy prototype.",
+        "Reuse established patterns where appropriate; no component-library inspection or adoption is claimed."
+      ],
+      "dependencies": "The execution identity, authorisation, recurrence storage and outcome contract are unspecified; the design is not ready for release.",
+      "release_checks": "Before release, verify the agreed contracts, role and failure cases, accessible interactions and authoritative outcomes in an authorised test environment. None of those live checks have been performed here.",
+      "measurement_plan": "Propose evaluating correct understanding of scope and recurrence in a pilot. There are no measured results."
+    },
+    "openQuestions": [
+      {
+        "question": "The execution identity, authorisation, recurrence storage and outcome contract are unspecified; the design is not ready for release.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  }
+]

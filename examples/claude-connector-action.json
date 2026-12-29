@@ -1,0 +1,242 @@
+[
+  {
+    "schemaVersion": 1,
+    "skill": "frame-product-problem",
+    "scenario": "claude-connector-action",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: let an assistant turn a conversation summary into an action in a connected service."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "request": "Hypothetical request: let an assistant turn a conversation summary into an action in a connected service.",
+      "user_problem": "Define the intended task and external effect before treating a natural-language request as authority to act.",
+      "affected_people": "The person delegating work; people affected by the external action; administrators who control access.",
+      "system_context": "Separate retrieved source material, proposed action, connected identity and execution outcome. Account and connector scope are implementation inputs, not guesses.",
+      "options": [
+        "Return an editable action proposal with no external effect.",
+        "Prototype a contextual review and explicit execution boundary for consequential changes.",
+        "Keep the task read-only if authority or value is unclear."
+      ],
+      "smallest_test": "Use a fictional connected task list to ask a person what will change, under whose authority, and what the result means. Run no external tool or connector.",
+      "out_of_scope": "No connector installation, credential collection, claims about all Claude confirmation settings, or assertions that a production action was performed.",
+      "measurement_plan": "Propose measuring correct prediction of action scope, detection of a wrong target and successful recovery in a prototype. No results are available."
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-product-workflows",
+    "scenario": "claude-connector-action",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: let an assistant turn a conversation summary into an action in a connected service."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "task_scope": "Hypothetical request: let an assistant turn a conversation summary into an action in a connected service.",
+      "actors_and_states": [
+        "The person delegating work; people affected by the external action; administrators who control access.",
+        "Retrieve → propose → edit → approve when warranted → execute → confirm / partial completion / unknown outcome / failure; permission expiry can interrupt the path."
+      ],
+      "risks_to_inspect": "Risk to inspect: a plausible proposal or approval may be mistaken for a completed external action. The current live interface has not been evaluated.",
+      "recovery": "Check the external result before retrying an uncertain write; preserve the proposed content and offer an appropriate human hand-off.",
+      "accessibility_checks": "Test keyboard editing and focus return after a tool outcome, clear pending/success text and accessible error information.",
+      "coverage": "Documentation and a hypothetical task only. No live screens, keyboard test, system result or participant behaviour was observed.",
+      "verification_plan": [
+        "Use a fictional connected task list to ask a person what will change, under whose authority, and what the result means. Run no external tool or connector.",
+        "The connected-service action/result contract, permission enforcement and duplicate handling must be specified and tested in an isolated environment."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "research-to-priorities",
+    "scenario": "claude-connector-action",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: let an assistant turn a conversation summary into an action in a connected service."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "evidence_inventory": "No interviews, analytics or customer findings were supplied. Platform documentation (if listed) constrains the exercise; it is not research evidence.",
+      "opportunities": "Define the intended task and external effect before treating a natural-language request as authority to act.",
+      "provisional_priorities": "Propose resolving action scope and outcome verification before increasing autonomy. No stakeholder agreement or engineering estimate is supplied.",
+      "workshop_plan": "Proposed 30-minute decision workshop: pre-read the task and evidence limits; identify the disputed assumption; compare options with Product and Engineering; agree the next small test, an owner and a revisit trigger. The workshop has not occurred.",
+      "agreements_and_dissent": "Possible conflict: faster delegation versus inspectability. Compare low-risk reads with consequential writes instead of applying one confirmation rule to all work. No actual agreement or dissent has been recorded.",
+      "ownership": "Unassigned. Seek the relevant Product, Engineering and Research partners; no named person has committed.",
+      "revisit_trigger": "Revisit after the small test or an authoritative system contract changes; do not invent a delivery date."
+    },
+    "openQuestions": [
+      {
+        "question": "The connected-service action/result contract, permission enforcement and duplicate handling must be specified and tested in an isolated environment.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-ai-interactions",
+    "scenario": "claude-connector-action",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: let an assistant turn a conversation summary into an action in a connected service."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "ai_role": "AI prepares the proposed action and may explain source context; deterministic product controls must handle authority and result states.",
+      "context_and_authority": "Make actor, target, connected identity and permitted action scope inspectable. Distinguish a personal connection from a shared-credential context without asserting its configuration.",
+      "proposal_approval_execution": "Retrieve → propose → edit → approve when warranted → execute → confirm / partial completion / unknown outcome / failure; permission expiry can interrupt the path.",
+      "controls": "Use a review appropriate to consequence and reversibility. Give concise sources and limitations, not private model reasoning or a guarantee of correctness.",
+      "failure_and_recovery": "Check the external result before retrying an uncertain write; preserve the proposed content and offer an appropriate human hand-off.",
+      "verification_plan": [
+        "Use a fictional connected task list to ask a person what will change, under whose authority, and what the result means. Run no external tool or connector.",
+        "The connected-service action/result contract, permission enforcement and duplicate handling must be specified and tested in an isolated environment."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "prepare-design-delivery",
+    "scenario": "claude-connector-action",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: let an assistant turn a conversation summary into an action in a connected service."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "delivery_slice": "Proposed: a reviewable prototype for the defined task, with external effects simulated; implementation is not approved.",
+      "non_goals": "No connector installation, credential collection, claims about all Claude confirmation settings, or assertions that a production action was performed.",
+      "acceptance_criteria": [
+        "Given an editable proposal with no execution, when it is shown, the product does not label the external action complete.",
+        "Given an unknown write result, when recovery is offered, the system checks the authoritative result before allowing a duplicate action."
+      ],
+      "state_and_pattern_coverage": [
+        "Retrieve → propose → edit → approve when warranted → execute → confirm / partial completion / unknown outcome / failure; permission expiry can interrupt the path.",
+        "Test keyboard editing and focus return after a tool outcome, clear pending/success text and accessible error information.",
+        "Reuse established patterns where appropriate; no component-library inspection or adoption is claimed."
+      ],
+      "dependencies": "The connected-service action/result contract, permission enforcement and duplicate handling must be specified and tested in an isolated environment.",
+      "release_checks": "Before release, verify the agreed contracts, role and failure cases, accessible interactions and authoritative outcomes in an authorised test environment. None of those live checks have been performed here.",
+      "measurement_plan": "Propose measuring correct prediction of action scope, detection of a wrong target and successful recovery in a prototype. No results are available."
+    },
+    "openQuestions": [
+      {
+        "question": "The connected-service action/result contract, permission enforcement and duplicate handling must be specified and tested in an isolated environment.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  }
+]

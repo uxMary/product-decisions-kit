@@ -1,0 +1,242 @@
+[
+  {
+    "schemaVersion": 1,
+    "skill": "frame-product-problem",
+    "scenario": "kit-draft-live",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make editing a live subscriber automation feel faster."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://help.kit.com/en/articles/18929985-visual-automations-2-0-how-to-use-kit-visual-automations"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "request": "Hypothetical request: make editing a live subscriber automation feel faster.",
+      "user_problem": "Understand whether the friction is editing effort, confidence about what is live, or uncertainty about who a change affects.",
+      "affected_people": "A creator editing an automation; subscribers who may be affected by a later publication.",
+      "system_context": "Map authoring, draft review, publication and subscriber outcomes as different parts of the journey.",
+      "options": [
+        "Improve the explanation of draft versus live state without changing the editor.",
+        "Prototype a scoped review of the proposed change and affected branches.",
+        "Defer new controls if existing behaviour is already understood and the problem is elsewhere."
+      ],
+      "smallest_test": "Use a synthetic automation and ask a creator to explain which version is running before and after a proposed publication. No emails or subscriber records are used.",
+      "out_of_scope": "No real sends, blanket rollback promise, automatic publication or assumption about how every in-flight subscriber is handled.",
+      "measurement_plan": "Propose observing correct version understanding and completion of a draft edit. Establish baseline and task definition before setting a target."
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-product-workflows",
+    "scenario": "kit-draft-live",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make editing a live subscriber automation feel faster."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://help.kit.com/en/articles/18929985-visual-automations-2-0-how-to-use-kit-visual-automations"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "task_scope": "Hypothetical request: make editing a live subscriber automation feel faster.",
+      "actors_and_states": [
+        "A creator editing an automation; subscribers who may be affected by a later publication.",
+        "Live version running + separate draft editing → review → publish attempt → confirmed live version / failure / unknown result; inspect in-flight subscriber handling separately."
+      ],
+      "risks_to_inspect": "Risk to inspect: edit completion may be mistaken for publication, or publication may be assumed to undo an earlier external effect. Neither is asserted as a current UI defect.",
+      "recovery": "Retain the draft after failure and reconcile the published version after an uncertain result. Do not promise to retract emails that were already sent.",
+      "accessibility_checks": "Check focus across branch review, clear non-colour version labels and announced publication outcomes in a prototype.",
+      "coverage": "Documentation and a hypothetical task only. No live screens, keyboard test, system result or participant behaviour was observed.",
+      "verification_plan": [
+        "Use a synthetic automation and ask a creator to explain which version is running before and after a proposed publication. No emails or subscriber records are used.",
+        "Product and Engineering must specify version reconciliation and in-flight subscriber semantics; no contract is invented."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "research-to-priorities",
+    "scenario": "kit-draft-live",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make editing a live subscriber automation feel faster."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://help.kit.com/en/articles/18929985-visual-automations-2-0-how-to-use-kit-visual-automations"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "evidence_inventory": "No interviews, analytics or customer findings were supplied. Platform documentation (if listed) constrains the exercise; it is not research evidence.",
+      "opportunities": "Understand whether the friction is editing effort, confidence about what is live, or uncertainty about who a change affects.",
+      "provisional_priorities": "Propose establishing version and affected-audience understanding before optimising edit speed. Research and capacity are not supplied.",
+      "workshop_plan": "Proposed 30-minute decision workshop: pre-read the task and evidence limits; identify the disputed assumption; compare options with Product and Engineering; agree the next small test, an owner and a revisit trigger. The workshop has not occurred.",
+      "agreements_and_dissent": "Possible trade-off: minimise clicks versus preserve confidence about a consequential change. Test a concise review instead of assuming either side wins. No actual agreement or dissent has been recorded.",
+      "ownership": "Unassigned. Seek the relevant Product, Engineering and Research partners; no named person has committed.",
+      "revisit_trigger": "Revisit after the small test or an authoritative system contract changes; do not invent a delivery date."
+    },
+    "openQuestions": [
+      {
+        "question": "Product and Engineering must specify version reconciliation and in-flight subscriber semantics; no contract is invented.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-ai-interactions",
+    "scenario": "kit-draft-live",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make editing a live subscriber automation feel faster."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://help.kit.com/en/articles/18929985-visual-automations-2-0-how-to-use-kit-visual-automations"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "ai_role": "An AI authoring aid is optional. A proposed automation is different from a live campaign and should remain editable.",
+      "context_and_authority": "Describe access to draft content separately from the authority to publish. Subscriber effects require the relevant product/engineering contract.",
+      "proposal_approval_execution": "Live version running + separate draft editing → review → publish attempt → confirmed live version / failure / unknown result; inspect in-flight subscriber handling separately.",
+      "controls": "Let a creator inspect material changes before consequential publication; allow ordinary draft edits without repeated approval.",
+      "failure_and_recovery": "Retain the draft after failure and reconcile the published version after an uncertain result. Do not promise to retract emails that were already sent.",
+      "verification_plan": [
+        "Use a synthetic automation and ask a creator to explain which version is running before and after a proposed publication. No emails or subscriber records are used.",
+        "Product and Engineering must specify version reconciliation and in-flight subscriber semantics; no contract is invented."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "prepare-design-delivery",
+    "scenario": "kit-draft-live",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make editing a live subscriber automation feel faster."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://help.kit.com/en/articles/18929985-visual-automations-2-0-how-to-use-kit-visual-automations"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "delivery_slice": "Proposed: a reviewable prototype for the defined task, with external effects simulated; implementation is not approved.",
+      "non_goals": "No real sends, blanket rollback promise, automatic publication or assumption about how every in-flight subscriber is handled.",
+      "acceptance_criteria": [
+        "Given a running version and an edited draft, when the draft is saved, the proposed interface still identifies which version is live.",
+        "Given an uncertain publish result, when the creator returns, the product reconciles the live version before offering a potentially duplicate publication."
+      ],
+      "state_and_pattern_coverage": [
+        "Live version running + separate draft editing → review → publish attempt → confirmed live version / failure / unknown result; inspect in-flight subscriber handling separately.",
+        "Check focus across branch review, clear non-colour version labels and announced publication outcomes in a prototype.",
+        "Reuse established patterns where appropriate; no component-library inspection or adoption is claimed."
+      ],
+      "dependencies": "Product and Engineering must specify version reconciliation and in-flight subscriber semantics; no contract is invented.",
+      "release_checks": "Before release, verify the agreed contracts, role and failure cases, accessible interactions and authoritative outcomes in an authorised test environment. None of those live checks have been performed here.",
+      "measurement_plan": "Propose observing correct version understanding and completion of a draft edit. Establish baseline and task definition before setting a target."
+    },
+    "openQuestions": [
+      {
+        "question": "Product and Engineering must specify version reconciliation and in-flight subscriber semantics; no contract is invented.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  }
+]

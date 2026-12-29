@@ -1,0 +1,242 @@
+[
+  {
+    "schemaVersion": 1,
+    "skill": "frame-product-problem",
+    "scenario": "maps-offline-context",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make an offline journey feel exactly like an online journey."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/maps/answer/6291838?co=GENIE.PlatformAndroid&hl=en"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "request": "Hypothetical request: make an offline journey feel exactly like an online journey.",
+      "user_problem": "Understand which part of confidence is lost when information is unavailable rather than promising full parity.",
+      "affected_people": "A person planning a drive with limited connectivity; passengers affected by route choices.",
+      "system_context": "Separate downloaded coverage, connectivity, route availability and freshness of information. The example is Android-documentation based, not a live driving assessment.",
+      "options": [
+        "Clarify what is and is not available for the current context.",
+        "Prototype a pre-trip coverage check and an honest degraded state.",
+        "Retain a simple deterministic flow instead of introducing an assistant."
+      ],
+      "smallest_test": "Review a synthetic planning flow at rest with a route inside and outside specified downloaded coverage. Do not test while driving or use anyone’s real location.",
+      "out_of_scope": "No real navigation, current traffic claim, live routing test, location collection or new AI feature.",
+      "measurement_plan": "Propose testing whether people correctly predict the information available in each context. Baseline and field behaviour remain unknown."
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-product-workflows",
+    "scenario": "maps-offline-context",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make an offline journey feel exactly like an online journey."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/maps/answer/6291838?co=GENIE.PlatformAndroid&hl=en"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "task_scope": "Hypothetical request: make an offline journey feel exactly like an online journey.",
+      "actors_and_states": [
+        "A person planning a drive with limited connectivity; passengers affected by route choices.",
+        "Online planning → coverage check → connectivity lost → supported offline task / unavailable information → reconnection; freshness can differ from connectivity."
+      ],
+      "risks_to_inspect": "Risk to inspect: cached information could be read as live, or a route beyond downloaded coverage could be assumed available. These are test hypotheses.",
+      "recovery": "Make the constraint understandable, preserve relevant planning context and expose a safe next step without promising unavailable information.",
+      "accessibility_checks": "Check readable status cues beyond colour, large targets, screen-reader labels and planning at rest; device use and accessibility have not been audited.",
+      "coverage": "Documentation and a hypothetical task only. No live screens, keyboard test, system result or participant behaviour was observed.",
+      "verification_plan": [
+        "Review a synthetic planning flow at rest with a route inside and outside specified downloaded coverage. Do not test while driving or use anyone’s real location.",
+        "Routing, coverage and freshness signals must be defined by the implementation team before the proposed behaviour can be verified."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "research-to-priorities",
+    "scenario": "maps-offline-context",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make an offline journey feel exactly like an online journey."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/maps/answer/6291838?co=GENIE.PlatformAndroid&hl=en"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "evidence_inventory": "No interviews, analytics or customer findings were supplied. Platform documentation (if listed) constrains the exercise; it is not research evidence.",
+      "opportunities": "Understand which part of confidence is lost when information is unavailable rather than promising full parity.",
+      "provisional_priorities": "Propose setting truthful availability expectations before visual parity. Customer research is not supplied.",
+      "workshop_plan": "Proposed 30-minute decision workshop: pre-read the task and evidence limits; identify the disputed assumption; compare options with Product and Engineering; agree the next small test, an owner and a revisit trigger. The workshop has not occurred.",
+      "agreements_and_dissent": "Possible tension: a visually consistent experience versus an obvious degraded state. Test comprehension of the limitation rather than treating visual sameness as the goal. No actual agreement or dissent has been recorded.",
+      "ownership": "Unassigned. Seek the relevant Product, Engineering and Research partners; no named person has committed.",
+      "revisit_trigger": "Revisit after the small test or an authoritative system contract changes; do not invent a delivery date."
+    },
+    "openQuestions": [
+      {
+        "question": "Routing, coverage and freshness signals must be defined by the implementation team before the proposed behaviour can be verified.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-ai-interactions",
+    "scenario": "maps-offline-context",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make an offline journey feel exactly like an online journey."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/maps/answer/6291838?co=GENIE.PlatformAndroid&hl=en"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "ai_role": "Not applicable to this defined offline-state review. A deterministic explanation can address the task; adding an agent is not justified.",
+      "context_and_authority": "No AI delegation or tool execution is in scope. Location permissions and routing correctness need separate product-level verification.",
+      "proposal_approval_execution": "Online planning → coverage check → connectivity lost → supported offline task / unavailable information → reconnection; freshness can differ from connectivity.",
+      "controls": "Retain ordinary user control over the planning task. Do not add a fictional AI approval gate.",
+      "failure_and_recovery": "Make the constraint understandable, preserve relevant planning context and expose a safe next step without promising unavailable information.",
+      "verification_plan": [
+        "Review a synthetic planning flow at rest with a route inside and outside specified downloaded coverage. Do not test while driving or use anyone’s real location.",
+        "Routing, coverage and freshness signals must be defined by the implementation team before the proposed behaviour can be verified."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "prepare-design-delivery",
+    "scenario": "maps-offline-context",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: make an offline journey feel exactly like an online journey."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/maps/answer/6291838?co=GENIE.PlatformAndroid&hl=en"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "delivery_slice": "Proposed: a reviewable prototype for the defined task, with external effects simulated; implementation is not approved.",
+      "non_goals": "No real navigation, current traffic claim, live routing test, location collection or new AI feature.",
+      "acceptance_criteria": [
+        "Given a specified offline context, when the interface displays route information, unavailable live information is not presented as current.",
+        "Given a test route outside defined downloaded coverage, when a task is attempted, the relevant limit is explained instead of implying full support."
+      ],
+      "state_and_pattern_coverage": [
+        "Online planning → coverage check → connectivity lost → supported offline task / unavailable information → reconnection; freshness can differ from connectivity.",
+        "Check readable status cues beyond colour, large targets, screen-reader labels and planning at rest; device use and accessibility have not been audited.",
+        "Reuse established patterns where appropriate; no component-library inspection or adoption is claimed."
+      ],
+      "dependencies": "Routing, coverage and freshness signals must be defined by the implementation team before the proposed behaviour can be verified.",
+      "release_checks": "Before release, verify the agreed contracts, role and failure cases, accessible interactions and authoritative outcomes in an authorised test environment. None of those live checks have been performed here.",
+      "measurement_plan": "Propose testing whether people correctly predict the information available in each context. Baseline and field behaviour remain unknown."
+    },
+    "openQuestions": [
+      {
+        "question": "Routing, coverage and freshness signals must be defined by the implementation team before the proposed behaviour can be verified.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  }
+]

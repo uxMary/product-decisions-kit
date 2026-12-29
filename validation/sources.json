@@ -1,0 +1,65 @@
+[
+  {
+    "id": "supabase-tables",
+    "product": "Supabase",
+    "title": "Tables and data",
+    "url": "https://supabase.com/docs/guides/database/tables",
+    "reviewed": "2026-12-29",
+    "fact": "The documentation distinguishes table creation and row-level access. A data request can return no rows under a policy while an owner-context SQL query behaves differently.",
+    "boundary": "No authenticated dashboard or project was tested."
+  },
+  {
+    "id": "kit-automations",
+    "product": "Kit",
+    "title": "Visual Automations 2.0 overview",
+    "url": "https://help.kit.com/en/articles/18929985-visual-automations-2-0-how-to-use-kit-visual-automations",
+    "reviewed": "2026-12-29",
+    "fact": "The documentation separates draft edits from the live automation, which continues running while a draft is edited.",
+    "boundary": "No real subscriber, automation or send was accessed."
+  },
+  {
+    "id": "claude-connectors",
+    "product": "Claude",
+    "title": "Use connectors to extend capabilities",
+    "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+    "reviewed": "2026-12-29",
+    "fact": "Connector access depends on the connected service permissions. Shared-credential connectors can have a different access scope from individually connected accounts.",
+    "boundary": "No connector authorization or external action was performed."
+  },
+  {
+    "id": "maps-offline",
+    "product": "Google Maps",
+    "title": "Download areas and navigate offline",
+    "url": "https://support.google.com/maps/answer/6291838?co=GENIE.PlatformAndroid&hl=en",
+    "reviewed": "2026-12-29",
+    "fact": "Downloaded coverage matters for offline driving. Live traffic and alternate routes are unavailable offline.",
+    "boundary": "Android documentation only; no route, location or device was tested."
+  },
+  {
+    "id": "pay-processing",
+    "product": "Google Pay India",
+    "title": "Check the status of your transaction",
+    "url": "https://support.google.com/pay/india/answer/16920039?hl=en-IN",
+    "reviewed": "2026-12-29",
+    "fact": "The help page distinguishes a processing payment from its eventual result and advises against repeating the payment while it is processing.",
+    "boundary": "India-specific documentation only; no account, payment or bank record was accessed."
+  },
+  {
+    "id": "nielsen-heuristics",
+    "product": "Method reference",
+    "title": "10 Usability Heuristics for User Interface Design — Jakob Nielsen",
+    "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+    "reviewed": "2026-12-29",
+    "fact": "Heuristics are broad review principles. This kit uses original task-focused questions, with attribution, rather than reproducing the source checklist.",
+    "boundary": "A heuristic review is not evidence of user success."
+  },
+  {
+    "id": "wcag22",
+    "product": "Accessibility reference",
+    "title": "Web Content Accessibility Guidelines 2.2 — W3C",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "reviewed": "2026-12-29",
+    "fact": "Accessibility requirements include error identification and status messages, among many other criteria.",
+    "boundary": "The kit cannot certify WCAG conformance; a scoped implementation audit is needed."
+  }
+]

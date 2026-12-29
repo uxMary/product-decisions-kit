@@ -1,0 +1,242 @@
+[
+  {
+    "schemaVersion": 1,
+    "skill": "frame-product-problem",
+    "scenario": "pay-uncertain-outcome",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a prominent retry action whenever a payment takes too long."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/pay/india/answer/16920039?hl=en-IN"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "request": "Hypothetical request: add a prominent retry action whenever a payment takes too long.",
+      "user_problem": "Help a person understand an unresolved outcome and avoid an unsafe duplicate action, rather than treating delay as failure.",
+      "affected_people": "A payer, the intended recipient and support staff reconciling an uncertain outcome.",
+      "system_context": "Separate request initiation, displayed processing state, authoritative transaction result and reconciliation. No banking system or real transfer is accessed.",
+      "options": [
+        "Improve status explanation and the route to checking the existing transaction.",
+        "Prototype result reconciliation before offering a new action.",
+        "Keep the current action boundary if the perceived issue is only a hypothetical concern."
+      ],
+      "smallest_test": "Use synthetic transaction states in a non-transactional prototype. Ask what a person believes happened and what they would do next; do not initiate or retry a payment.",
+      "out_of_scope": "No real money movement, refund timing promise, cancellation guarantee, financial advice or assertion that the live app lacks a safeguard.",
+      "measurement_plan": "Propose evaluating correct outcome understanding and avoidance of a duplicate attempt in a synthetic task. No production loss reduction or success rate is claimed."
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-product-workflows",
+    "scenario": "pay-uncertain-outcome",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a prominent retry action whenever a payment takes too long."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/pay/india/answer/16920039?hl=en-IN"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "task_scope": "Hypothetical request: add a prominent retry action whenever a payment takes too long.",
+      "actors_and_states": [
+        "A payer, the intended recipient and support staff reconciling an uncertain outcome.",
+        "Initiated → processing → authoritative success / failure; a network timeout can leave the client uncertain while the transaction continues."
+      ],
+      "risks_to_inspect": "Risk to inspect: a delayed result may be mislabelled failure and lead to a second action. Consequence matters even though occurrence is unknown.",
+      "recovery": "Provide a route to the existing transaction status and reconciliation, rather than treating a client timeout as proof the effect did not occur.",
+      "accessibility_checks": "Check announced processing/result changes, clear text status and accessible help paths. A broad accessibility pass is not implied.",
+      "coverage": "Documentation and a hypothetical task only. No live screens, keyboard test, system result or participant behaviour was observed.",
+      "verification_plan": [
+        "Use synthetic transaction states in a non-transactional prototype. Ask what a person believes happened and what they would do next; do not initiate or retry a payment.",
+        "Engineering must specify authoritative statuses, reconciliation and duplicate prevention. Verification uses synthetic or explicitly isolated test data only."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "research-to-priorities",
+    "scenario": "pay-uncertain-outcome",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a prominent retry action whenever a payment takes too long."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/pay/india/answer/16920039?hl=en-IN"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "evidence_inventory": "No interviews, analytics or customer findings were supplied. Platform documentation (if listed) constrains the exercise; it is not research evidence.",
+      "opportunities": "Help a person understand an unresolved outcome and avoid an unsafe duplicate action, rather than treating delay as failure.",
+      "provisional_priorities": "Propose establishing safe handling of uncertainty before optimising speed of repetition. Treat required result semantics as a blocker for delivery.",
+      "workshop_plan": "Proposed 30-minute decision workshop: pre-read the task and evidence limits; identify the disputed assumption; compare options with Product and Engineering; agree the next small test, an owner and a revisit trigger. The workshop has not occurred.",
+      "agreements_and_dissent": "Possible stakeholder request: reduce waiting. Counterpoint: an unverified retry can duplicate an effect. Resolve with the authoritative state contract, not an invented conversion estimate. No actual agreement or dissent has been recorded.",
+      "ownership": "Unassigned. Seek the relevant Product, Engineering and Research partners; no named person has committed.",
+      "revisit_trigger": "Revisit after the small test or an authoritative system contract changes; do not invent a delivery date."
+    },
+    "openQuestions": [
+      {
+        "question": "Engineering must specify authoritative statuses, reconciliation and duplicate prevention. Verification uses synthetic or explicitly isolated test data only.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "review-ai-interactions",
+    "scenario": "pay-uncertain-outcome",
+    "status": "proposed",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a prominent retry action whenever a payment takes too long."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/pay/india/answer/16920039?hl=en-IN"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "ai_role": "Not applicable to executing this deterministic payment-status task. AI must not be introduced to decide or retry payments in this exercise.",
+      "context_and_authority": "No payment authority or real account access is supplied. An explanatory assistant, if separately justified, must not imply execution authority.",
+      "proposal_approval_execution": "Initiated → processing → authoritative success / failure; a network timeout can leave the client uncertain while the transaction continues.",
+      "controls": "Keep any proposed user help separate from money movement; do not promise reversibility or autonomous retries.",
+      "failure_and_recovery": "Provide a route to the existing transaction status and reconciliation, rather than treating a client timeout as proof the effect did not occur.",
+      "verification_plan": [
+        "Use synthetic transaction states in a non-transactional prototype. Ask what a person believes happened and what they would do next; do not initiate or retry a payment.",
+        "Engineering must specify authoritative statuses, reconciliation and duplicate prevention. Verification uses synthetic or explicitly isolated test data only."
+      ]
+    },
+    "openQuestions": [
+      {
+        "question": "What evidence shows this is the actual user problem, and which context should be tested first?",
+        "blocking": false,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "skill": "prepare-design-delivery",
+    "scenario": "pay-uncertain-outcome",
+    "status": "blocked",
+    "evidence": [
+      {
+        "id": "SCENARIO",
+        "type": "synthetic-scenario",
+        "summary": "Hypothetical request: add a prominent retry action whenever a payment takes too long."
+      },
+      {
+        "id": "DOC",
+        "type": "public-documentation",
+        "summary": "Documented platform constraint; see the source register for the bounded factual summary.",
+        "source": "https://support.google.com/pay/india/answer/16920039?hl=en-IN"
+      }
+    ],
+    "basis": [
+      "SCENARIO",
+      "DOC"
+    ],
+    "artifact": {
+      "delivery_slice": "Proposed: a reviewable prototype for the defined task, with external effects simulated; implementation is not approved.",
+      "non_goals": "No real money movement, refund timing promise, cancellation guarantee, financial advice or assertion that the live app lacks a safeguard.",
+      "acceptance_criteria": [
+        "Given a processing transaction, when a client timeout occurs, the proposed interface does not infer failure from the timeout alone.",
+        "Given an unresolved authoritative result, when recovery is presented, it supports checking the existing transaction instead of initiating a duplicate payment."
+      ],
+      "state_and_pattern_coverage": [
+        "Initiated → processing → authoritative success / failure; a network timeout can leave the client uncertain while the transaction continues.",
+        "Check announced processing/result changes, clear text status and accessible help paths. A broad accessibility pass is not implied.",
+        "Reuse established patterns where appropriate; no component-library inspection or adoption is claimed."
+      ],
+      "dependencies": "Engineering must specify authoritative statuses, reconciliation and duplicate prevention. Verification uses synthetic or explicitly isolated test data only.",
+      "release_checks": "Before release, verify the agreed contracts, role and failure cases, accessible interactions and authoritative outcomes in an authorised test environment. None of those live checks have been performed here.",
+      "measurement_plan": "Propose evaluating correct outcome understanding and avoidance of a duplicate attempt in a synthetic task. No production loss reduction or success rate is claimed."
+    },
+    "openQuestions": [
+      {
+        "question": "Engineering must specify authoritative statuses, reconciliation and duplicate prevention. Verification uses synthetic or explicitly isolated test data only.",
+        "blocking": true,
+        "owner": "unassigned"
+      }
+    ],
+    "limitations": [
+      "Author-written desk-review example, not an independently evaluated model output.",
+      "No live product test, participant study, stakeholder agreement or measured outcome.",
+      "All requests and proposed changes are hypothetical; product documentation is not customer research."
+    ]
+  }
+]
